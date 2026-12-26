@@ -1,0 +1,15 @@
+# Replace INFINITY_CORE_HOST with the address of your Infinity Core.
+[Unit]
+Description=DI.FM channels for Infinity Core (extension)
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/python3 %h/infinity-difm/difm_radio.py INFINITY_CORE_HOST
+Restart=on-failure
+RestartSec=30
+RestartPreventExitStatus=3
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target
