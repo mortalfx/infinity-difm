@@ -23,7 +23,7 @@ that runs on your own network. Python standard library only, nothing to `pip ins
 - A DI.FM Premium subscription and its listen key.
 - Python 3.9 or newer on a computer that stays on and can reach Infinity Core on port 8931.
 
-It is used daily on Linux. macOS and Windows have not been tested.
+It runs on Linux. macOS and Windows have not been tested.
 
 ## Install
 
@@ -102,3 +102,7 @@ python3 -m unittest discover -s tests
 `infinity_core_api.py` is the unmodified Python SDK 0.9.0 from
 [Infinity-Core-API](https://github.com/tekchansin/Infinity-Core-API), under the MIT licence in
 `LICENSE.infinity-core-api`.
+
+## License
+
+[MIT](LICENSE)
